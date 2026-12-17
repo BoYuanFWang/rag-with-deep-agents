@@ -1,3 +1,10 @@
 .venv
 .env
+*.pyc
+*.pyo
 __pycache__/
+.DS_Store
+dist/
+out/
+.cache
+node_modules/
